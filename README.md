@@ -91,6 +91,8 @@ This script is very much in development so please take care and people to active
 
 ## Version vNext
 - Enabled empty hiddenPBK file deletion when only a device tunnel is configured
+- Perform various code cleanup tasks
+- Add DNS Cache Fallback to improve DNS resolution in scenarios where partial DNS resolution is available
 
 ## Version 5.4.1
 - Added checks to delete empty hiddenPBK files on profile update to avoid rare issues with profile installation
